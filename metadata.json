@@ -1,0 +1,6 @@
+{
+  "name": "Princess House × V4 Company — Proposta Audiovisual",
+  "description": "Proposta comercial interativa de captação de vídeo e entregáveis estratégicos da V4 Company (Nunes & Co · Squad On Fire) para a Princess House.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
