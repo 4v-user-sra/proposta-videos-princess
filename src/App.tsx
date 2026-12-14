@@ -24,7 +24,7 @@ import {
 gsap.registerPlugin(ScrollTrigger);
 
 const HERO_IMAGE = '/src/assets/images/hero_princess_venue_1797262155296.jpg';
-const CAPTURE_IMAGE = '/src/assets/images/captacao_festa_editorial_1797262157656.jpg';
+const CAPTURE_IMAGE = '/assets/aistudio/WhatsApp_Image_2026-08-31_at_08.23.57__1__715ce263.jpeg';
 const DETAILS_IMAGE = '/src/assets/images/detalhes_festa_luxo_1797262158876.jpg';
 const CTA_IMAGE = '/src/assets/images/cta_festa_bokeh_1797262159951.jpg';
 

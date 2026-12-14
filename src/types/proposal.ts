@@ -17,8 +17,8 @@ export const DEFAULT_PROPOSAL_CONFIG: ProposalConfig = {
   captureTeam:
     'Captação cinematográfica em 4K com câmera principal estabilizada + captação vertical dedicada (Reels/Stories), áudio ambiente e iluminação portátil quente',
   institutionalMode: 'two_videos',
-  investmentValue: 3800,
-  paymentTerms: '50% na aprovação da proposta + 50% na entrega dos materiais',
+  investmentValue: 3000,
+  paymentTerms: 'R$ 3.000,00 à vista no PIX ou R$ 3.800,00 em até 12x',
   deliveryAndValidity: 'Entrega em até 10 dias úteis após o evento · Proposta válida por 7 dias',
   whatsappNumber: '5511999999999',
   cityDate: 'Nunes & Co · Squad On Fire',
